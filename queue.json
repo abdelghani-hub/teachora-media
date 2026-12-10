@@ -9,32 +9,7 @@
     "min_hours_between_posts": 10,
     "variety": "Every Reel must differ from the last 3 in concept, music genre, motion/transition set and colour scheme; see reel-templates/README.md and the style field of posted items."
   },
-  "queue": [
-    {
-      "id": "ts0004-dice-flash-challenge",
-      "product": "TS-0004 Count & Clip: Dice Dots 1-12",
-      "tpt_id": 18673232,
-      "price": "FREE",
-      "type": "reel",
-      "file": "reels/ts0004-dice-flash-challenge.mp4",
-      "thumb_offset_ms": 2300,
-      "style": {
-        "concept": "flash challenge game show (3 timed rounds, score stars, comment-your-score CTA)",
-        "genre": "chiptune 140 BPM",
-        "motion": "countdown zoom, flash cut, dice tumble + land, cover slam/flip, reveal shake, iris to yellow, irisIn to product, spin stamp",
-        "colors": "cream hook, navy game board, yellow 'your turn', green end"
-      },
-      "caption": "⚡ Flash challenge: can your class say it in 1 second? 🎲 A subitizing game for PreK and kindergarten math: the dice flash, then hide. Say the number before the timer runs out!\n\nPlay the 3 rounds with your class and comment your score below 👇 (3 stars = dice pros!)\n\nIt comes from our Dice Dots clip cards: 17 cards in 2 levels (one die 1-6, two dice 2-12), 18 print-and-go pages with an answer key and a Roll & Find bonus game.\n\n🎁 FREE on @teacherspayteachers. Tap the link in bio to download it from the Teachora Studio store!",
-      "hashtags": [
-        "#kindergartenteacher",
-        "#prekteacher",
-        "#subitizing",
-        "#mathcenters",
-        "#teacherspayteachers"
-      ],
-      "status": "queued"
-    }
-  ],
+  "queue": [],
   "posted": [
     {
       "id": "ts0002-ten-frames-reel",
@@ -59,6 +34,19 @@
         "genre": "marimba pop 120 BPM",
         "motion": "same as ten frames",
         "colors": "cream, purple end"
+      }
+    },
+    {
+      "id": "ts0004-dice-flash-challenge",
+      "date": "2026-12-10",
+      "permalink": "https://www.instagram.com/reel/DgyYa-_z1WG/",
+      "media_id": "18135825814773832",
+      "via": "windsor",
+      "style": {
+        "concept": "flash challenge game show (3 timed rounds, score stars, comment-your-score CTA)",
+        "genre": "chiptune 140 BPM",
+        "motion": "countdown zoom, flash cut, dice tumble + land, cover slam/flip, reveal shake, iris to yellow, irisIn to product, spin stamp",
+        "colors": "cream hook, navy game board, yellow 'your turn', green end"
       }
     }
   ]
