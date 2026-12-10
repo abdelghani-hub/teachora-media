@@ -1,28 +1,40 @@
 # Reel templates (animation-studio plugin)
 
-Each folder holds the 4 source files of a finished 19 s, 9:16 Teachora Reel
-(score.js = timeline, song.js = music, film.js = picture, index.html) plus
-`assets/cover.png` (listing image 1 of the product, 1092 px).
+Folders = finished Teachora Reels (score.js timeline, song.js music, film.js picture,
+index.html, assets/cover.png = listing image 1). `Baloo2.ttf` = brand font.
+- `ten-frames-reel`, `tally-marks-reel`, `dice-dots-reel`: concept A "single clip card" (marimba, 120 BPM).
+- `dice-flash-challenge`: concept B "flash challenge game show" (chiptune, 140 BPM, Shots.film transitions).
 
-## Make a new Reel for another product
-1. Load the `animation-studio:animation-studio` skill, then scaffold:
-   `node <skill-dir>/scripts/new-project.js /home/claude/<name>-reel --format 9:16`
-2. Copy the closest template's score.js, song.js, film.js, index.html into it,
-   `mkdir assets`, copy `reel-templates/Baloo2.ttf` to `assets/Baloo2.ttf`.
-3. Cover: put listing image 1 at `assets/cover.png` if you can get it
-   (Drive folder of the product). If you can't, set `COVER = null` handling:
-   the product scene then shows only the pills, which is fine.
-4. Change the data: hook words ("IS IT x OR y?"), the card drawing (what
-   appears one item per note), choices (right answer + 2 real mistakes, as on
-   the product's close-up image), the caption under the card, the pills
-   (cards / levels / pages), the end-card title, and the end colour
-   (one brand colour per Reel: teal, purple, blue, green or coral).
-   For a PAID product replace the FREE stamp with "NEW" and "on TPT" stays.
-5. `LUFS=-13 node song.js`, `node engine/render.js sheet 0 19 20 5` (look),
-   `node engine/render.js video` (background, ~1 min), `mux`, `verify`
-   (must say "in sync").
-6. Re-encode for upload:
-   `ffmpeg -i out/<name>-reel.mp4 -c:v libx264 -preset veryfast -crf 22 -pix_fmt yuv420p -profile:v high -c:a aac -b:a 160k -ar 48000 -movflags +faststart reels/<id>.mp4`
+## THE VARIETY RULE (seller's request 2026-12-10)
+Same brand, never the same Reel. Keep only the identity: Cubes & Soleil colours
+(navy #1B2F43, cream #FFF6E7, yellow #FFC93C, coral #EF5B5B, teal #1A9A8C, blue #306DB6,
+green #3D9E50, purple #6A4C94), Baloo 2 + Caveat, the TEACHORA STUDIO sun signature at the end.
+Everything else must CHANGE from the last 3 posted Reels (read `style` in queue.json `posted`):
+- **Concept** (pick one not used in the last 3): flash challenge / game show · "spot the mistake"
+  (a wrong answer is clipped, buzzer, kids fix it) · speed round against a timer · "this or that"
+  (two cards, which is right?) · mystery reveal (zoom in on part of a card, guess, zoom out) ·
+  teacher-tip countdown ("3 ways to use clip cards") · before/after (messy center → organised) ·
+  "can you beat the kids?" quiz · beat-synced card montage with counting chant · story mini-scene
+  (a character solves cards) · sort it (items fly into the right group) · ASMR-style clip & pin.
+- **Music**: change genre and tempo (Genre packs: lofi, chiptune, orchestral, edm, afrobeats,
+  boombap; or own instruments) and change the SFX palette.
+- **Motion**: change transitions (Shots.film: cut, flash, whip, push, zoom, iris, irisIn, paper,
+  wipe), camera (push, pan, shake, handheld), the way items appear (pop, tumble, slide, draw-on,
+  stamp, flip, typewriter), the background treatment and the colour of each section.
+- **Interaction** (always at least one): pause-and-answer moment, countdown/timer, "comment your
+  answer/score", "save this for Monday", "tag a teacher friend", a question on screen before the reveal.
+- First 1–2 s must hook with movement + a question; ≤ 22 s; text inside the 9:16 safe area
+  (y 221–1498, x 60–940); every hit `sync: 'av'` and `verify` must say "in sync".
+Record the new Reel's `style` (concept, genre, motion, colors) in queue.json.
 
-Card facts (numbers, levels, page counts) must come from the product's
-launch sheet in the TPT project, never invented.
+## Recipe
+1. Load `animation-studio:animation-studio`; scaffold `node <skill-dir>/scripts/new-project.js /home/claude/<name> --format 9:16`.
+2. Write NEW score.js / song.js / film.js for the chosen concept (use these folders only as code
+   examples: helpers like box/circle/txt/sun/dotPaper, the end-card signature). `mkdir assets`,
+   copy Baloo2.ttf; add listing image 1 as assets/cover.png if available (else skip the cover shot).
+3. Facts (cards, levels, pages, answers) only from the product's launch sheet. FREE stamp only for
+   free products; paid → "NEW ON TPT".
+4. `LUFS=-13 node song.js` → `render.js sheet` (look at it, fix overlaps) → `video` (background) →
+   `mux` → `verify` ("in sync").
+5. Re-encode: `ffmpeg -i out/<name>.mp4 -c:v libx264 -preset veryfast -crf 22 -pix_fmt yuv420p -profile:v high -c:a aac -b:a 160k -ar 48000 -movflags +faststart reels/<id>.mp4`
+6. Copy the 4 source files + cover into `reel-templates/<id>/` so future runs can see it.
