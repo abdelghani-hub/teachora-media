@@ -9,29 +9,7 @@
     "min_hours_between_posts": 10,
     "variety": "Every Reel must differ from the last 3 in concept, music genre, motion/transition set and colour scheme; see reel-templates/README.md and the style field of posted items."
   },
-  "queue": [
-    {
-      "id": "ts0005-base-ten-spot-the-mistake",
-      "status": "queued",
-      "product": "TS-0005",
-      "video": "reels/ts0005-base-ten-spot-the-mistake.mp4",
-      "thumb_offset_ms": 3500,
-      "caption": "🔎 Can you spot the mistake? A student clipped 91... but the base ten blocks say something else!\nBase ten blocks clip cards for kindergarten and 1st grade place value centers.\n\nCase No. 2 is yours: 1 ten rod, 4 ones, and the clip is on 5. 🤔 What did this student count wrong? Tell me in the comments 👇 and tag a teacher friend who sees this mix-up every year.\n\n✏️ 19 cards in 2 levels: teen numbers 11-19, then numbers from 20 to 40\n✏️ Color and black & white cards, recording sheets and answer key (18 pages)\n\n🎁 FREE on @teacherspayteachers. Tap the link in bio to download it from the Teachora Studio store!",
-      "hashtags": [
-        "#iteachk",
-        "#firstgradeteacher",
-        "#placevalue",
-        "#mathcenters",
-        "#teacherspayteachers"
-      ],
-      "style": {
-        "concept": "spot the mistake (detective: magnifier finds 91 clipped for 19, pause countdown, fix; case 2 left unsolved for the comments)",
-        "genre": "sneaky detective boom-bap 92 BPM (pluck, brass stabs, record scratch, bwomp)",
-        "motion": "handheld camera, sweeping magnifying glass, flying clothespin, drawn X + card shake, whip to case 2, hard cuts, bouncing letter blocks, sunray end",
-        "colors": "blue graph paper, coral case 2, tan product, navy end"
-      }
-    }
-  ],
+  "queue": [],
   "posted": [
     {
       "id": "ts0002-ten-frames-reel",
@@ -69,6 +47,27 @@
         "genre": "chiptune 140 BPM",
         "motion": "countdown zoom, flash cut, dice tumble + land, cover slam/flip, reveal shake, iris to yellow, irisIn to product, spin stamp",
         "colors": "cream hook, navy game board, yellow 'your turn', green end"
+      }
+    },
+    {
+      "id": "ts0005-base-ten-spot-the-mistake",
+      "date": "2026-12-15",
+      "permalink": "https://www.instagram.com/reel/Dg_Q5Vny44W/",
+      "media_id": "18406162024204844",
+      "via": "windsor",
+      "caption": "🔎 Can you spot the mistake? A student clipped 91... but the base ten blocks say something else!\nBase ten blocks clip cards for kindergarten and 1st grade place value centers.\n\nCase No. 2 is yours: 1 ten rod, 4 ones, and the clip is on 5. 🤔 What did this student count wrong? Tell me in the comments 👇 and tag a teacher friend who sees this mix-up every year.\n\n✏️ 19 cards in 2 levels: teen numbers 11-19, then numbers from 20 to 40\n✏️ Color and black & white cards, recording sheets and answer key (18 pages)\n\n🎁 FREE on @teacherspayteachers. Tap the link in bio to download it from the Teachora Studio store!",
+      "hashtags": [
+        "#iteachk",
+        "#firstgradeteacher",
+        "#placevalue",
+        "#mathcenters",
+        "#teacherspayteachers"
+      ],
+      "style": {
+        "concept": "spot the mistake (detective: magnifier finds 91 clipped for 19, pause countdown, fix; case 2 left unsolved for the comments)",
+        "genre": "sneaky detective boom-bap 92 BPM (pluck, brass stabs, record scratch, bwomp)",
+        "motion": "handheld camera, sweeping magnifying glass, flying clothespin, drawn X + card shake, whip to case 2, hard cuts, bouncing letter blocks, sunray end",
+        "colors": "blue graph paper, coral case 2, tan product, navy end"
       }
     }
   ]
