@@ -9,7 +9,29 @@
     "min_hours_between_posts": 10,
     "variety": "Every Reel must differ from the last 3 in concept, music genre, motion/transition set and colour scheme; see reel-templates/README.md and the style field of posted items."
   },
-  "queue": [],
+  "queue": [
+    {
+      "id": "ts0006-beginning-sounds-mystery-zoom",
+      "product": "TS-0006 Beginning Sounds Clip Cards (TpT 18688818, FREE)",
+      "status": "queued",
+      "file": "reels/ts0006-beginning-sounds-mystery-zoom.mp4",
+      "thumb_offset_ms": 2000,
+      "caption": "👀 What is it? Can you name the picture AND its first sound before we zoom out?\nBeginning sounds clip cards for PreK and kindergarten literacy centers.\n\nThe last mystery picture stays behind the doors... 🚪 Does it start with f, w or v? Drop your guess in the comments 👇 then save this one for your next phonics small group.\n\n✏️ 22 picture cards in 2 levels: first consonants, then more consonants and short vowels\n✏️ Color and black & white cards, recording sheets, worksheets and answer key (18 pages)\n\n🎁 FREE on @teacherspayteachers. Tap the link in bio to download it from the Teachora Studio store!",
+      "hashtags": [
+        "#prekteacher",
+        "#kindergartenteacher",
+        "#phonics",
+        "#literacycenters",
+        "#teacherspayteachers"
+      ],
+      "style": {
+        "concept": "mystery zoom reveal (extreme close-up of a real card, 3-2-1 stepped zoom-out, name it + clip the first sound; third picture never revealed, guess in the comments)",
+        "genre": "afrobeats 108 BPM (log drum, guitar stabs, pizzicato questions, e-piano + string reveals, lens clicks)",
+        "motion": "camera inside the picture pulling back in beat steps, elastic reveal, spinning clothespin, label strips unrolling, push up, wipe, sliding doors slam/open, swinging FREE circles on clothespins",
+        "colors": "orange tiger stripes hook, purple rings, teal rings, lava orange, blue doors, yellow product, coral end"
+      }
+    }
+  ],
   "posted": [
     {
       "id": "ts0002-ten-frames-reel",
