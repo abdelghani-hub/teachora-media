@@ -9,29 +9,7 @@
     "min_hours_between_posts": 10,
     "variety": "Every Reel must differ from the last 3 in concept, music genre, motion/transition set and colour scheme; see reel-templates/README.md and the style field of posted items."
   },
-  "queue": [
-    {
-      "id": "ts0007-winter-addition-this-or-that",
-      "status": "queued",
-      "product": "TS-0007 Winter Addition Within 10 Clip Cards (TpT 18712353, FREE)",
-      "file": "reels/ts0007-winter-addition-this-or-that.mp4",
-      "thumb_offset_ms": 1300,
-      "caption": "❄️ This or that? Pick the right mitten before the snowball flies! Winter addition within 10 clip cards for kindergarten and 1st grade math centers.\n\nPause, count both groups and pick 👀 Round 3 is all yours: is 4 + 3 the 7 or the 8 mitten? Comment your answer 👇 and tag a teacher friend who needs a January math center.\n\n⛄ 18 clip cards in 2 levels: sums to 5, then sums 6 to 10\n⛄ Color and black & white cards, recording sheets, 2 practice pages and an answer key (17 pages)\n\n🎁 FREE on @teacherspayteachers. Tap the link in bio to grab it from the Teachora Studio store!",
-      "hashtags": [
-        "#iteachk",
-        "#iteachfirst",
-        "#kindergartenmath",
-        "#mathcenters",
-        "#teacherspayteachers"
-      ],
-      "style": {
-        "concept": "this or that (a real card hangs over a snowy clothesline, two mittens = two answers; pause & pick with a melting-snowflake countdown, a snowball knocks the wrong mitten off, a clothespin clips the right one; round 3 freezes for 'comment 7 or 8' + tag a teacher friend)",
-        "genre": "snowy lo-fi 90 BPM (swung e-piano, music-box melody, sleigh-bell shaker, snowball whoosh + poof, wooden snap + glass ting, glassy freeze hit)",
-        "motion": "card drops in on strings and sways, mittens swing in from the sides and sway in the wind, arcing snowball + snow-puff burst + camera shake, falling clothespin bite, paper and zoom transitions, frost freeze-frame, snowball splat on the lens, FREE snowballs squash-land",
-        "colors": "ice blue hook, pine green round 2, blue night round 3, cream product, teal end"
-      }
-    }
-  ],
+  "queue": [],
   "posted": [
     {
       "id": "ts0002-ten-frames-reel",
@@ -114,6 +92,30 @@
         "genre": "afrobeats 108 BPM (log drum, guitar stabs, pizzicato questions, e-piano + string reveals, lens clicks)",
         "motion": "camera inside the picture pulling back in beat steps, elastic reveal, spinning clothespin, label strips unrolling, push up, wipe, sliding doors slam/open, swinging FREE circles on clothespins",
         "colors": "orange tiger stripes hook, purple rings, teal rings, lava orange, blue doors, yellow product, coral end"
+      }
+    },
+    {
+      "id": "ts0007-winter-addition-this-or-that",
+      "date": "2026-12-18",
+      "permalink": "https://www.instagram.com/reel/DhEa5d0BHK2/",
+      "media_id": "18183709984436026",
+      "via": "windsor",
+      "product": "TS-0007 Winter Addition Within 10 Clip Cards (TpT 18712353, FREE)",
+      "file": "reels/ts0007-winter-addition-this-or-that.mp4",
+      "thumb_offset_ms": 1300,
+      "caption": "❄️ This or that? Pick the right mitten before the snowball flies! Winter addition within 10 clip cards for kindergarten and 1st grade math centers.\n\nPause, count both groups and pick 👀 Round 3 is all yours: is 4 + 3 the 7 or the 8 mitten? Comment your answer 👇 and tag a teacher friend who needs a January math center.\n\n⛄ 18 clip cards in 2 levels: sums to 5, then sums 6 to 10\n⛄ Color and black & white cards, recording sheets, 2 practice pages and an answer key (17 pages)\n\n🎁 FREE on @teacherspayteachers. Tap the link in bio to grab it from the Teachora Studio store!",
+      "hashtags": [
+        "#iteachk",
+        "#iteachfirst",
+        "#kindergartenmath",
+        "#mathcenters",
+        "#teacherspayteachers"
+      ],
+      "style": {
+        "concept": "this or that (a real card hangs over a snowy clothesline, two mittens = two answers; pause & pick with a melting-snowflake countdown, a snowball knocks the wrong mitten off, a clothespin clips the right one; round 3 freezes for 'comment 7 or 8' + tag a teacher friend)",
+        "genre": "snowy lo-fi 90 BPM (swung e-piano, music-box melody, sleigh-bell shaker, snowball whoosh + poof, wooden snap + glass ting, glassy freeze hit)",
+        "motion": "card drops in on strings and sways, mittens swing in from the sides and sway in the wind, arcing snowball + snow-puff burst + camera shake, falling clothespin bite, paper and zoom transitions, frost freeze-frame, snowball splat on the lens, FREE snowballs squash-land",
+        "colors": "ice blue hook, pine green round 2, blue night round 3, cream product, teal end"
       }
     }
   ]
