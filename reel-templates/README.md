@@ -6,6 +6,7 @@ index.html, assets/cover.png = listing image 1). `Baloo2.ttf` = brand font.
 - `dice-flash-challenge`: concept B "flash challenge game show" (chiptune, 140 BPM, Shots.film transitions).
 - `ts0005-base-ten-spot-the-mistake`: concept C "spot the mistake" detective (boom-bap, 92 BPM, magnifier, graph paper).
 - `ts0006-beginning-sounds-mystery-zoom`: concept D "mystery zoom reveal" (afrobeats, 108 BPM, camera inside the picture, sliding doors; card pictures = Fluent Emoji flat SVGs, MIT, from npm `@iconify-json/fluent-emoji-flat`).
+- `ts0007-winter-addition-this-or-that`: concept E "this or that" (snowy lo-fi, 90 BPM, card on strings over a clothesline, two answer mittens, snowball knock-off, clothespin bite, frost freeze-frame, lens splat; real cards A8/B2/B4 drawn in canvas with Fluent Emoji).
 
 ## THE VARIETY RULE (seller's request 2026-12-10)
 Same brand, never the same Reel. Keep only the identity: Cubes & Soleil colours
