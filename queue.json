@@ -9,29 +9,7 @@
   "min_hours_between_posts": 10,
   "variety": "Every Reel must differ from the last 3 in concept, music genre, motion/transition set and colour scheme; see reel-templates/README.md and the style field of posted items."
  },
- "queue": [
-  {
-   "id": "ts0008-syllable-snow-globe-sort",
-   "status": "queued",
-   "product": "TS-0008 Winter Syllables Clip Cards (TpT 18712361, FREE)",
-   "file": "reels/ts0008-syllable-snow-globe-sort.mp4",
-   "thumb_offset_ms": 3350,
-   "caption": "👏 Clap it & sort it! How many claps in snowboarder? Winter syllable clip cards for PreK and kindergarten literacy centers.\n\nPause, clap it out and pick a snow globe: comment 1, 2 or 3 👇 Tag a teacher friend who is planning January centers, and save this for Monday!\n\n❄️ 18 winter clip cards in 2 levels: 1–2 syllables, then 1–3 syllables\n❄️ Color and black & white cards, recording sheets, 2 practice pages and an answer key (17 pages)\n\n🎁 FREE on @teacherspayteachers. Tap the link in bio to download it from the Teachora Studio store!",
-   "hashtags": [
-    "#prekteacher",
-    "#kindergartenteacher",
-    "#literacycenters",
-    "#phonics",
-    "#teacherspayteachers"
-   ],
-   "style": {
-    "concept": "clap it & sort it (a real card flips over to each picture, the syllables pop as pills on big handclaps, the picture is tossed into the snow globe with that many claps and the globe shakes; your turn: snowboarder with a 3-2-1 pause-and-clap countdown, 'which snow globe? comment 1, 2 or 3' + tag a teacher friend)",
-    "genre": "stomp-clap folk 104 BPM (strummed acoustic guitar, foot stomps, glockenspiel hook, layered syllable handclaps, 'hey!' gang shout, glass clink + snow-shaker swirl, wood-tick countdown)",
-    "motion": "strip slam-in, card swoops in and flips (scaleX) to each new picture, beat punch-in camera on every clap, clap burst rays, arcing spinning toss into the globe + globe wobble + snow swirl, full-screen card-flip transition, snow-flurry wipe, cover flips in, FREE stamp slam, end flash",
-    "colors": "purple sort board, sunshine yellow your turn, blue product, navy end"
-   }
-  }
- ],
+ "queue": [],
  "posted": [
   {
    "id": "ts0002-ten-frames-reel",
@@ -138,6 +116,30 @@
     "genre": "snowy lo-fi 90 BPM (swung e-piano, music-box melody, sleigh-bell shaker, snowball whoosh + poof, wooden snap + glass ting, glassy freeze hit)",
     "motion": "card drops in on strings and sways, mittens swing in from the sides and sway in the wind, arcing snowball + snow-puff burst + camera shake, falling clothespin bite, paper and zoom transitions, frost freeze-frame, snowball splat on the lens, FREE snowballs squash-land",
     "colors": "ice blue hook, pine green round 2, blue night round 3, cream product, teal end"
+   }
+  },
+  {
+   "id": "ts0008-syllable-snow-globe-sort",
+   "date": "2026-12-23",
+   "permalink": "https://www.instagram.com/reel/DhRS4Sep9MU/",
+   "media_id": "18090918974706319",
+   "via": "windsor",
+   "product": "TS-0008 Winter Syllables Clip Cards (TpT 18712361, FREE)",
+   "file": "reels/ts0008-syllable-snow-globe-sort.mp4",
+   "thumb_offset_ms": 3350,
+   "caption": "👏 Clap it & sort it! How many claps in snowboarder? Winter syllable clip cards for PreK and kindergarten literacy centers.\n\nPause, clap it out and pick a snow globe: comment 1, 2 or 3 👇 Tag a teacher friend who is planning January centers, and save this for Monday!\n\n❄️ 18 winter clip cards in 2 levels: 1–2 syllables, then 1–3 syllables\n❄️ Color and black & white cards, recording sheets, 2 practice pages and an answer key (17 pages)\n\n🎁 FREE on @teacherspayteachers. Tap the link in bio to download it from the Teachora Studio store!",
+   "hashtags": [
+    "#prekteacher",
+    "#kindergartenteacher",
+    "#literacycenters",
+    "#phonics",
+    "#teacherspayteachers"
+   ],
+   "style": {
+    "concept": "clap it & sort it (a real card flips over to each picture, the syllables pop as pills on big handclaps, the picture is tossed into the snow globe with that many claps and the globe shakes; your turn: snowboarder with a 3-2-1 pause-and-clap countdown, 'which snow globe? comment 1, 2 or 3' + tag a teacher friend)",
+    "genre": "stomp-clap folk 104 BPM (strummed acoustic guitar, foot stomps, glockenspiel hook, layered syllable handclaps, 'hey!' gang shout, glass clink + snow-shaker swirl, wood-tick countdown)",
+    "motion": "strip slam-in, card swoops in and flips (scaleX) to each new picture, beat punch-in camera on every clap, clap burst rays, arcing spinning toss into the globe + globe wobble + snow swirl, full-screen card-flip transition, snow-flurry wipe, cover flips in, FREE stamp slam, end flash",
+    "colors": "purple sort board, sunshine yellow your turn, blue product, navy end"
    }
   }
  ]
