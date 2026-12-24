@@ -9,29 +9,7 @@
     "min_hours_between_posts": 10,
     "variety": "Every Reel must differ from the last 3 in concept, music genre, motion/transition set and colour scheme; see reel-templates/README.md and the style field of posted items."
   },
-  "queue": [
-    {
-      "id": "ts0009-cvc-vowel-slot-machine",
-      "status": "queued",
-      "product": "TS-0009 CVC Words Clip Cards (TpT 18712364, FREE)",
-      "file": "reels/ts0009-cvc-vowel-slot-machine.mp4",
-      "thumb_offset_ms": 4600,
-      "caption": "🎰 Can you read it before the bell? CVC words clip cards for kindergarten and 1st grade phonics centers.\n\nPause on your turn: is it fix, fox or fax? Comment the word 👇 Tag a teacher friend and save this for Monday!\n\n🔤 18 CVC clip cards in 2 levels: ★A changes one consonant, ★B changes only the vowel\n✏️ Color and black & white cards, recording sheets, 2 practice pages and an answer key (17 pages)\n\n🎁 FREE on @teacherspayteachers. Tap the link in bio and grab it from the Teachora Studio store!",
-      "hashtags": [
-        "#iteachk",
-        "#firstgradeteacher",
-        "#cvcwords",
-        "#phonicsactivities",
-        "#teacherspayteachers"
-      ],
-      "style": {
-        "concept": "vowel slot machine speed read (consonant reels land, lever pull, the vowel reel spins against a fuse timer and stops with a ding on the real ★B card's word, clothespin clips it + coin shower; your turn f ? x with a 3-2-1 countdown, the bell freezes the reel on '?', 'comment the word: fix, fox or fax?' + tag a teacher + save for Monday)",
-        "genre": "disco-funk 118 BPM (four-on-the-floor kick, off-beat open hats, octave slap bass, clav stabs, string swell, brass stabs; casino SFX: lever clunk, 16th ratchet, ding, wooden snap, coin shower, countdown beeps, big bell)",
-        "motion": "machine drops and squashes, chasing marquee bulbs, vertical reel spin with motion-blur ghosts + overshoot stop, lever pull spring, draining fuse bar, dutch-rock camera on the beat with punch-ins, card push in/out, clothespin rises and bites, coin burst with gravity, diagonal colour wipe, iris from the lever, whip pan, rotating sunburst, falling coins on the end card",
-        "colors": "coral round 1, green round 2, teal your turn, sunshine yellow product, cream end"
-      }
-    }
-  ],
+  "queue": [],
   "posted": [
     {
       "id": "ts0002-ten-frames-reel",
@@ -162,6 +140,30 @@
         "genre": "stomp-clap folk 104 BPM (strummed acoustic guitar, foot stomps, glockenspiel hook, layered syllable handclaps, 'hey!' gang shout, glass clink + snow-shaker swirl, wood-tick countdown)",
         "motion": "strip slam-in, card swoops in and flips (scaleX) to each new picture, beat punch-in camera on every clap, clap burst rays, arcing spinning toss into the globe + globe wobble + snow swirl, full-screen card-flip transition, snow-flurry wipe, cover flips in, FREE stamp slam, end flash",
         "colors": "purple sort board, sunshine yellow your turn, blue product, navy end"
+      }
+    },
+    {
+      "id": "ts0009-cvc-vowel-slot-machine",
+      "date": "2026-12-24",
+      "permalink": "https://www.instagram.com/reel/DhT3r8mhd-t/",
+      "media_id": "18141936922740993",
+      "via": "windsor",
+      "product": "TS-0009 CVC Words Clip Cards (TpT 18712364, FREE)",
+      "file": "reels/ts0009-cvc-vowel-slot-machine.mp4",
+      "thumb_offset_ms": 4600,
+      "caption": "🎰 Can you read it before the bell? CVC words clip cards for kindergarten and 1st grade phonics centers.\n\nPause on your turn: is it fix, fox or fax? Comment the word 👇 Tag a teacher friend and save this for Monday!\n\n🔤 18 CVC clip cards in 2 levels: ★A changes one consonant, ★B changes only the vowel\n✏️ Color and black & white cards, recording sheets, 2 practice pages and an answer key (17 pages)\n\n🎁 FREE on @teacherspayteachers. Tap the link in bio and grab it from the Teachora Studio store!",
+      "hashtags": [
+        "#iteachk",
+        "#firstgradeteacher",
+        "#cvcwords",
+        "#phonicsactivities",
+        "#teacherspayteachers"
+      ],
+      "style": {
+        "concept": "vowel slot machine speed read (consonant reels land, lever pull, the vowel reel spins against a fuse timer and stops with a ding on the real ★B card's word, clothespin clips it + coin shower; your turn f ? x with a 3-2-1 countdown, the bell freezes the reel on '?', 'comment the word: fix, fox or fax?' + tag a teacher + save for Monday)",
+        "genre": "disco-funk 118 BPM (four-on-the-floor kick, off-beat open hats, octave slap bass, clav stabs, string swell, brass stabs; casino SFX: lever clunk, 16th ratchet, ding, wooden snap, coin shower, countdown beeps, big bell)",
+        "motion": "machine drops and squashes, chasing marquee bulbs, vertical reel spin with motion-blur ghosts + overshoot stop, lever pull spring, draining fuse bar, dutch-rock camera on the beat with punch-ins, card push in/out, clothespin rises and bites, coin burst with gravity, diagonal colour wipe, iris from the lever, whip pan, rotating sunburst, falling coins on the end card",
+        "colors": "coral round 1, green round 2, teal your turn, sunshine yellow product, cream end"
       }
     }
   ]
