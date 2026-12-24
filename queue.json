@@ -1,146 +1,168 @@
 {
- "rules": {
-  "max_hashtags": 5,
-  "hashtag_formula": "2 audience tags + 2 topic tags + #teacherspayteachers",
-  "always_tag": [
-   "teacherspayteachers"
+  "rules": {
+    "max_hashtags": 5,
+    "hashtag_formula": "2 audience tags + 2 topic tags + #teacherspayteachers",
+    "always_tag": [
+      "teacherspayteachers"
+    ],
+    "cover_thumb_offset_ms": 10300,
+    "min_hours_between_posts": 10,
+    "variety": "Every Reel must differ from the last 3 in concept, music genre, motion/transition set and colour scheme; see reel-templates/README.md and the style field of posted items."
+  },
+  "queue": [
+    {
+      "id": "ts0009-cvc-vowel-slot-machine",
+      "status": "queued",
+      "product": "TS-0009 CVC Words Clip Cards (TpT 18712364, FREE)",
+      "file": "reels/ts0009-cvc-vowel-slot-machine.mp4",
+      "thumb_offset_ms": 4600,
+      "caption": "🎰 Can you read it before the bell? CVC words clip cards for kindergarten and 1st grade phonics centers.\n\nPause on your turn: is it fix, fox or fax? Comment the word 👇 Tag a teacher friend and save this for Monday!\n\n🔤 18 CVC clip cards in 2 levels: ★A changes one consonant, ★B changes only the vowel\n✏️ Color and black & white cards, recording sheets, 2 practice pages and an answer key (17 pages)\n\n🎁 FREE on @teacherspayteachers. Tap the link in bio and grab it from the Teachora Studio store!",
+      "hashtags": [
+        "#iteachk",
+        "#firstgradeteacher",
+        "#cvcwords",
+        "#phonicsactivities",
+        "#teacherspayteachers"
+      ],
+      "style": {
+        "concept": "vowel slot machine speed read (consonant reels land, lever pull, the vowel reel spins against a fuse timer and stops with a ding on the real ★B card's word, clothespin clips it + coin shower; your turn f ? x with a 3-2-1 countdown, the bell freezes the reel on '?', 'comment the word: fix, fox or fax?' + tag a teacher + save for Monday)",
+        "genre": "disco-funk 118 BPM (four-on-the-floor kick, off-beat open hats, octave slap bass, clav stabs, string swell, brass stabs; casino SFX: lever clunk, 16th ratchet, ding, wooden snap, coin shower, countdown beeps, big bell)",
+        "motion": "machine drops and squashes, chasing marquee bulbs, vertical reel spin with motion-blur ghosts + overshoot stop, lever pull spring, draining fuse bar, dutch-rock camera on the beat with punch-ins, card push in/out, clothespin rises and bites, coin burst with gravity, diagonal colour wipe, iris from the lever, whip pan, rotating sunburst, falling coins on the end card",
+        "colors": "coral round 1, green round 2, teal your turn, sunshine yellow product, cream end"
+      }
+    }
   ],
-  "cover_thumb_offset_ms": 10300,
-  "min_hours_between_posts": 10,
-  "variety": "Every Reel must differ from the last 3 in concept, music genre, motion/transition set and colour scheme; see reel-templates/README.md and the style field of posted items."
- },
- "queue": [],
- "posted": [
-  {
-   "id": "ts0002-ten-frames-reel",
-   "date": "2026-12-08",
-   "permalink": "https://www.instagram.com/reel/Dgsps54Mw3J/",
-   "via": "browser",
-   "style": {
-    "concept": "single clip card: count 14 dots, clip hovers, snaps on 14",
-    "genre": "marimba pop 120 BPM",
-    "motion": "card slide-up, dot pops, clothespin snap, stamp",
-    "colors": "cream, teal end"
-   }
-  },
-  {
-   "id": "ts0003-tally-marks-reel",
-   "date": "2026-12-10",
-   "permalink": "https://www.instagram.com/reel/DgxEJeHthDl/",
-   "media_id": "18005267502106180",
-   "via": "windsor",
-   "style": {
-    "concept": "single clip card (same template as ten frames)",
-    "genre": "marimba pop 120 BPM",
-    "motion": "same as ten frames",
-    "colors": "cream, purple end"
-   }
-  },
-  {
-   "id": "ts0004-dice-flash-challenge",
-   "date": "2026-12-10",
-   "permalink": "https://www.instagram.com/reel/DgyYa-_z1WG/",
-   "media_id": "18135825814773832",
-   "via": "windsor",
-   "style": {
-    "concept": "flash challenge game show (3 timed rounds, score stars, comment-your-score CTA)",
-    "genre": "chiptune 140 BPM",
-    "motion": "countdown zoom, flash cut, dice tumble + land, cover slam/flip, reveal shake, iris to yellow, irisIn to product, spin stamp",
-    "colors": "cream hook, navy game board, yellow 'your turn', green end"
-   }
-  },
-  {
-   "id": "ts0005-base-ten-spot-the-mistake",
-   "date": "2026-12-15",
-   "permalink": "https://www.instagram.com/reel/Dg_Q5Vny44W/",
-   "media_id": "18406162024204844",
-   "via": "windsor",
-   "caption": "🔎 Can you spot the mistake? A student clipped 91... but the base ten blocks say something else!\nBase ten blocks clip cards for kindergarten and 1st grade place value centers.\n\nCase No. 2 is yours: 1 ten rod, 4 ones, and the clip is on 5. 🤔 What did this student count wrong? Tell me in the comments 👇 and tag a teacher friend who sees this mix-up every year.\n\n✏️ 19 cards in 2 levels: teen numbers 11-19, then numbers from 20 to 40\n✏️ Color and black & white cards, recording sheets and answer key (18 pages)\n\n🎁 FREE on @teacherspayteachers. Tap the link in bio to download it from the Teachora Studio store!",
-   "hashtags": [
-    "#iteachk",
-    "#firstgradeteacher",
-    "#placevalue",
-    "#mathcenters",
-    "#teacherspayteachers"
-   ],
-   "style": {
-    "concept": "spot the mistake (detective: magnifier finds 91 clipped for 19, pause countdown, fix; case 2 left unsolved for the comments)",
-    "genre": "sneaky detective boom-bap 92 BPM (pluck, brass stabs, record scratch, bwomp)",
-    "motion": "handheld camera, sweeping magnifying glass, flying clothespin, drawn X + card shake, whip to case 2, hard cuts, bouncing letter blocks, sunray end",
-    "colors": "blue graph paper, coral case 2, tan product, navy end"
-   }
-  },
-  {
-   "id": "ts0006-beginning-sounds-mystery-zoom",
-   "date": "2026-12-16",
-   "permalink": "https://www.instagram.com/reel/DhB1ulWBF67/",
-   "media_id": "18044317244890013",
-   "via": "windsor",
-   "product": "TS-0006 Beginning Sounds Clip Cards (TpT 18688818, FREE)",
-   "file": "reels/ts0006-beginning-sounds-mystery-zoom.mp4",
-   "thumb_offset_ms": 2000,
-   "caption": "👀 What is it? Can you name the picture AND its first sound before we zoom out?\nBeginning sounds clip cards for PreK and kindergarten literacy centers.\n\nThe last mystery picture stays behind the doors... 🚪 Does it start with f, w or v? Drop your guess in the comments 👇 then save this one for your next phonics small group.\n\n✏️ 22 picture cards in 2 levels: first consonants, then more consonants and short vowels\n✏️ Color and black & white cards, recording sheets, worksheets and answer key (18 pages)\n\n🎁 FREE on @teacherspayteachers. Tap the link in bio to download it from the Teachora Studio store!",
-   "hashtags": [
-    "#prekteacher",
-    "#kindergartenteacher",
-    "#phonics",
-    "#literacycenters",
-    "#teacherspayteachers"
-   ],
-   "style": {
-    "concept": "mystery zoom reveal (extreme close-up of a real card, 3-2-1 stepped zoom-out, name it + clip the first sound; third picture never revealed, guess in the comments)",
-    "genre": "afrobeats 108 BPM (log drum, guitar stabs, pizzicato questions, e-piano + string reveals, lens clicks)",
-    "motion": "camera inside the picture pulling back in beat steps, elastic reveal, spinning clothespin, label strips unrolling, push up, wipe, sliding doors slam/open, swinging FREE circles on clothespins",
-    "colors": "orange tiger stripes hook, purple rings, teal rings, lava orange, blue doors, yellow product, coral end"
-   }
-  },
-  {
-   "id": "ts0007-winter-addition-this-or-that",
-   "date": "2026-12-18",
-   "permalink": "https://www.instagram.com/reel/DhEa5d0BHK2/",
-   "media_id": "18183709984436026",
-   "via": "windsor",
-   "product": "TS-0007 Winter Addition Within 10 Clip Cards (TpT 18712353, FREE)",
-   "file": "reels/ts0007-winter-addition-this-or-that.mp4",
-   "thumb_offset_ms": 1300,
-   "caption": "❄️ This or that? Pick the right mitten before the snowball flies! Winter addition within 10 clip cards for kindergarten and 1st grade math centers.\n\nPause, count both groups and pick 👀 Round 3 is all yours: is 4 + 3 the 7 or the 8 mitten? Comment your answer 👇 and tag a teacher friend who needs a January math center.\n\n⛄ 18 clip cards in 2 levels: sums to 5, then sums 6 to 10\n⛄ Color and black & white cards, recording sheets, 2 practice pages and an answer key (17 pages)\n\n🎁 FREE on @teacherspayteachers. Tap the link in bio to grab it from the Teachora Studio store!",
-   "hashtags": [
-    "#iteachk",
-    "#iteachfirst",
-    "#kindergartenmath",
-    "#mathcenters",
-    "#teacherspayteachers"
-   ],
-   "style": {
-    "concept": "this or that (a real card hangs over a snowy clothesline, two mittens = two answers; pause & pick with a melting-snowflake countdown, a snowball knocks the wrong mitten off, a clothespin clips the right one; round 3 freezes for 'comment 7 or 8' + tag a teacher friend)",
-    "genre": "snowy lo-fi 90 BPM (swung e-piano, music-box melody, sleigh-bell shaker, snowball whoosh + poof, wooden snap + glass ting, glassy freeze hit)",
-    "motion": "card drops in on strings and sways, mittens swing in from the sides and sway in the wind, arcing snowball + snow-puff burst + camera shake, falling clothespin bite, paper and zoom transitions, frost freeze-frame, snowball splat on the lens, FREE snowballs squash-land",
-    "colors": "ice blue hook, pine green round 2, blue night round 3, cream product, teal end"
-   }
-  },
-  {
-   "id": "ts0008-syllable-snow-globe-sort",
-   "date": "2026-12-23",
-   "permalink": "https://www.instagram.com/reel/DhRS4Sep9MU/",
-   "media_id": "18090918974706319",
-   "via": "windsor",
-   "product": "TS-0008 Winter Syllables Clip Cards (TpT 18712361, FREE)",
-   "file": "reels/ts0008-syllable-snow-globe-sort.mp4",
-   "thumb_offset_ms": 3350,
-   "caption": "👏 Clap it & sort it! How many claps in snowboarder? Winter syllable clip cards for PreK and kindergarten literacy centers.\n\nPause, clap it out and pick a snow globe: comment 1, 2 or 3 👇 Tag a teacher friend who is planning January centers, and save this for Monday!\n\n❄️ 18 winter clip cards in 2 levels: 1–2 syllables, then 1–3 syllables\n❄️ Color and black & white cards, recording sheets, 2 practice pages and an answer key (17 pages)\n\n🎁 FREE on @teacherspayteachers. Tap the link in bio to download it from the Teachora Studio store!",
-   "hashtags": [
-    "#prekteacher",
-    "#kindergartenteacher",
-    "#literacycenters",
-    "#phonics",
-    "#teacherspayteachers"
-   ],
-   "style": {
-    "concept": "clap it & sort it (a real card flips over to each picture, the syllables pop as pills on big handclaps, the picture is tossed into the snow globe with that many claps and the globe shakes; your turn: snowboarder with a 3-2-1 pause-and-clap countdown, 'which snow globe? comment 1, 2 or 3' + tag a teacher friend)",
-    "genre": "stomp-clap folk 104 BPM (strummed acoustic guitar, foot stomps, glockenspiel hook, layered syllable handclaps, 'hey!' gang shout, glass clink + snow-shaker swirl, wood-tick countdown)",
-    "motion": "strip slam-in, card swoops in and flips (scaleX) to each new picture, beat punch-in camera on every clap, clap burst rays, arcing spinning toss into the globe + globe wobble + snow swirl, full-screen card-flip transition, snow-flurry wipe, cover flips in, FREE stamp slam, end flash",
-    "colors": "purple sort board, sunshine yellow your turn, blue product, navy end"
-   }
-  }
- ]
+  "posted": [
+    {
+      "id": "ts0002-ten-frames-reel",
+      "date": "2026-12-08",
+      "permalink": "https://www.instagram.com/reel/Dgsps54Mw3J/",
+      "via": "browser",
+      "style": {
+        "concept": "single clip card: count 14 dots, clip hovers, snaps on 14",
+        "genre": "marimba pop 120 BPM",
+        "motion": "card slide-up, dot pops, clothespin snap, stamp",
+        "colors": "cream, teal end"
+      }
+    },
+    {
+      "id": "ts0003-tally-marks-reel",
+      "date": "2026-12-10",
+      "permalink": "https://www.instagram.com/reel/DgxEJeHthDl/",
+      "media_id": "18005267502106180",
+      "via": "windsor",
+      "style": {
+        "concept": "single clip card (same template as ten frames)",
+        "genre": "marimba pop 120 BPM",
+        "motion": "same as ten frames",
+        "colors": "cream, purple end"
+      }
+    },
+    {
+      "id": "ts0004-dice-flash-challenge",
+      "date": "2026-12-10",
+      "permalink": "https://www.instagram.com/reel/DgyYa-_z1WG/",
+      "media_id": "18135825814773832",
+      "via": "windsor",
+      "style": {
+        "concept": "flash challenge game show (3 timed rounds, score stars, comment-your-score CTA)",
+        "genre": "chiptune 140 BPM",
+        "motion": "countdown zoom, flash cut, dice tumble + land, cover slam/flip, reveal shake, iris to yellow, irisIn to product, spin stamp",
+        "colors": "cream hook, navy game board, yellow 'your turn', green end"
+      }
+    },
+    {
+      "id": "ts0005-base-ten-spot-the-mistake",
+      "date": "2026-12-15",
+      "permalink": "https://www.instagram.com/reel/Dg_Q5Vny44W/",
+      "media_id": "18406162024204844",
+      "via": "windsor",
+      "caption": "🔎 Can you spot the mistake? A student clipped 91... but the base ten blocks say something else!\nBase ten blocks clip cards for kindergarten and 1st grade place value centers.\n\nCase No. 2 is yours: 1 ten rod, 4 ones, and the clip is on 5. 🤔 What did this student count wrong? Tell me in the comments 👇 and tag a teacher friend who sees this mix-up every year.\n\n✏️ 19 cards in 2 levels: teen numbers 11-19, then numbers from 20 to 40\n✏️ Color and black & white cards, recording sheets and answer key (18 pages)\n\n🎁 FREE on @teacherspayteachers. Tap the link in bio to download it from the Teachora Studio store!",
+      "hashtags": [
+        "#iteachk",
+        "#firstgradeteacher",
+        "#placevalue",
+        "#mathcenters",
+        "#teacherspayteachers"
+      ],
+      "style": {
+        "concept": "spot the mistake (detective: magnifier finds 91 clipped for 19, pause countdown, fix; case 2 left unsolved for the comments)",
+        "genre": "sneaky detective boom-bap 92 BPM (pluck, brass stabs, record scratch, bwomp)",
+        "motion": "handheld camera, sweeping magnifying glass, flying clothespin, drawn X + card shake, whip to case 2, hard cuts, bouncing letter blocks, sunray end",
+        "colors": "blue graph paper, coral case 2, tan product, navy end"
+      }
+    },
+    {
+      "id": "ts0006-beginning-sounds-mystery-zoom",
+      "date": "2026-12-16",
+      "permalink": "https://www.instagram.com/reel/DhB1ulWBF67/",
+      "media_id": "18044317244890013",
+      "via": "windsor",
+      "product": "TS-0006 Beginning Sounds Clip Cards (TpT 18688818, FREE)",
+      "file": "reels/ts0006-beginning-sounds-mystery-zoom.mp4",
+      "thumb_offset_ms": 2000,
+      "caption": "👀 What is it? Can you name the picture AND its first sound before we zoom out?\nBeginning sounds clip cards for PreK and kindergarten literacy centers.\n\nThe last mystery picture stays behind the doors... 🚪 Does it start with f, w or v? Drop your guess in the comments 👇 then save this one for your next phonics small group.\n\n✏️ 22 picture cards in 2 levels: first consonants, then more consonants and short vowels\n✏️ Color and black & white cards, recording sheets, worksheets and answer key (18 pages)\n\n🎁 FREE on @teacherspayteachers. Tap the link in bio to download it from the Teachora Studio store!",
+      "hashtags": [
+        "#prekteacher",
+        "#kindergartenteacher",
+        "#phonics",
+        "#literacycenters",
+        "#teacherspayteachers"
+      ],
+      "style": {
+        "concept": "mystery zoom reveal (extreme close-up of a real card, 3-2-1 stepped zoom-out, name it + clip the first sound; third picture never revealed, guess in the comments)",
+        "genre": "afrobeats 108 BPM (log drum, guitar stabs, pizzicato questions, e-piano + string reveals, lens clicks)",
+        "motion": "camera inside the picture pulling back in beat steps, elastic reveal, spinning clothespin, label strips unrolling, push up, wipe, sliding doors slam/open, swinging FREE circles on clothespins",
+        "colors": "orange tiger stripes hook, purple rings, teal rings, lava orange, blue doors, yellow product, coral end"
+      }
+    },
+    {
+      "id": "ts0007-winter-addition-this-or-that",
+      "date": "2026-12-18",
+      "permalink": "https://www.instagram.com/reel/DhEa5d0BHK2/",
+      "media_id": "18183709984436026",
+      "via": "windsor",
+      "product": "TS-0007 Winter Addition Within 10 Clip Cards (TpT 18712353, FREE)",
+      "file": "reels/ts0007-winter-addition-this-or-that.mp4",
+      "thumb_offset_ms": 1300,
+      "caption": "❄️ This or that? Pick the right mitten before the snowball flies! Winter addition within 10 clip cards for kindergarten and 1st grade math centers.\n\nPause, count both groups and pick 👀 Round 3 is all yours: is 4 + 3 the 7 or the 8 mitten? Comment your answer 👇 and tag a teacher friend who needs a January math center.\n\n⛄ 18 clip cards in 2 levels: sums to 5, then sums 6 to 10\n⛄ Color and black & white cards, recording sheets, 2 practice pages and an answer key (17 pages)\n\n🎁 FREE on @teacherspayteachers. Tap the link in bio to grab it from the Teachora Studio store!",
+      "hashtags": [
+        "#iteachk",
+        "#iteachfirst",
+        "#kindergartenmath",
+        "#mathcenters",
+        "#teacherspayteachers"
+      ],
+      "style": {
+        "concept": "this or that (a real card hangs over a snowy clothesline, two mittens = two answers; pause & pick with a melting-snowflake countdown, a snowball knocks the wrong mitten off, a clothespin clips the right one; round 3 freezes for 'comment 7 or 8' + tag a teacher friend)",
+        "genre": "snowy lo-fi 90 BPM (swung e-piano, music-box melody, sleigh-bell shaker, snowball whoosh + poof, wooden snap + glass ting, glassy freeze hit)",
+        "motion": "card drops in on strings and sways, mittens swing in from the sides and sway in the wind, arcing snowball + snow-puff burst + camera shake, falling clothespin bite, paper and zoom transitions, frost freeze-frame, snowball splat on the lens, FREE snowballs squash-land",
+        "colors": "ice blue hook, pine green round 2, blue night round 3, cream product, teal end"
+      }
+    },
+    {
+      "id": "ts0008-syllable-snow-globe-sort",
+      "date": "2026-12-23",
+      "permalink": "https://www.instagram.com/reel/DhRS4Sep9MU/",
+      "media_id": "18090918974706319",
+      "via": "windsor",
+      "product": "TS-0008 Winter Syllables Clip Cards (TpT 18712361, FREE)",
+      "file": "reels/ts0008-syllable-snow-globe-sort.mp4",
+      "thumb_offset_ms": 3350,
+      "caption": "👏 Clap it & sort it! How many claps in snowboarder? Winter syllable clip cards for PreK and kindergarten literacy centers.\n\nPause, clap it out and pick a snow globe: comment 1, 2 or 3 👇 Tag a teacher friend who is planning January centers, and save this for Monday!\n\n❄️ 18 winter clip cards in 2 levels: 1–2 syllables, then 1–3 syllables\n❄️ Color and black & white cards, recording sheets, 2 practice pages and an answer key (17 pages)\n\n🎁 FREE on @teacherspayteachers. Tap the link in bio to download it from the Teachora Studio store!",
+      "hashtags": [
+        "#prekteacher",
+        "#kindergartenteacher",
+        "#literacycenters",
+        "#phonics",
+        "#teacherspayteachers"
+      ],
+      "style": {
+        "concept": "clap it & sort it (a real card flips over to each picture, the syllables pop as pills on big handclaps, the picture is tossed into the snow globe with that many claps and the globe shakes; your turn: snowboarder with a 3-2-1 pause-and-clap countdown, 'which snow globe? comment 1, 2 or 3' + tag a teacher friend)",
+        "genre": "stomp-clap folk 104 BPM (strummed acoustic guitar, foot stomps, glockenspiel hook, layered syllable handclaps, 'hey!' gang shout, glass clink + snow-shaker swirl, wood-tick countdown)",
+        "motion": "strip slam-in, card swoops in and flips (scaleX) to each new picture, beat punch-in camera on every clap, clap burst rays, arcing spinning toss into the globe + globe wobble + snow swirl, full-screen card-flip transition, snow-flurry wipe, cover flips in, FREE stamp slam, end flash",
+        "colors": "purple sort board, sunshine yellow your turn, blue product, navy end"
+      }
+    }
+  ]
 }

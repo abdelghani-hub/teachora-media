@@ -7,6 +7,8 @@ index.html, assets/cover.png = listing image 1). `Baloo2.ttf` = brand font.
 - `ts0005-base-ten-spot-the-mistake`: concept C "spot the mistake" detective (boom-bap, 92 BPM, magnifier, graph paper).
 - `ts0006-beginning-sounds-mystery-zoom`: concept D "mystery zoom reveal" (afrobeats, 108 BPM, camera inside the picture, sliding doors; card pictures = Fluent Emoji flat SVGs, MIT, from npm `@iconify-json/fluent-emoji-flat`).
 - `ts0007-winter-addition-this-or-that`: concept E "this or that" (snowy lo-fi, 90 BPM, card on strings over a clothesline, two answer mittens, snowball knock-off, clothespin bite, frost freeze-frame, lens splat; real cards A8/B2/B4 drawn in canvas with Fluent Emoji).
+- `ts0008-syllable-snow-globe-sort`: concept "clap it & sort it" (stomp-clap folk, 104 BPM, card flips, syllable handclaps, toss into snow globes).
+- `ts0009-cvc-vowel-slot-machine`: concept "vowel slot machine" speed read vs a bell (disco-funk, 118 BPM, reels with motion blur, lever, fuse timer, clothespin + coin shower, iris + whip transitions). Note: engine `strings`/`brassNote` return {L,R} → use `bus.addStereo(x.L, x.R, t, g)`; `verify` only reads out/<folder>.mp4, so copy the re-encoded file there to verify it.
 
 ## THE VARIETY RULE (seller's request 2026-12-10)
 Same brand, never the same Reel. Keep only the identity: Cubes & Soleil colours
