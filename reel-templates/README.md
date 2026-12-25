@@ -10,6 +10,7 @@ index.html, assets/cover.png = listing image 1). `Baloo2.ttf` = brand font.
 - `ts0008-syllable-snow-globe-sort`: concept "clap it & sort it" (stomp-clap folk, 104 BPM, card flips, syllable handclaps, toss into snow globes).
 - `ts0009-cvc-vowel-slot-machine`: concept "vowel slot machine" speed read vs a bell (disco-funk, 118 BPM, reels with motion blur, lever, fuse timer, clothespin + coin shower, iris + whip transitions). Note: engine `strings`/`brassNote` return {L,R} → use `bus.addStereo(x.L, x.R, t, g)`; `verify` only reads out/<folder>.mp4, so copy the re-encoded file there to verify it.
 
+- `ts0010-teen-numbers-penguin-count-along`: concept "story mini-scene + count-along" (ice-rink swing jazz, 112 BPM, Pip the penguin kicks snowballs into ten frames, vibes note per landing, puzzle snap, skating timer track + ice crack; transitions skate-wipe, diamond, tilt-up, cell zoom, blinds). Note: there is no `I.metal` export, use `I.hat(true)` + a high `I.bell` for a ride.
 ## THE VARIETY RULE (seller's request 2026-12-10)
 Same brand, never the same Reel. Keep only the identity: Cubes & Soleil colours
 (navy #1B2F43, cream #FFF6E7, yellow #FFC93C, coral #EF5B5B, teal #1A9A8C, blue #306DB6,

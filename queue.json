@@ -9,7 +9,29 @@
     "min_hours_between_posts": 10,
     "variety": "Every Reel must differ from the last 3 in concept, music genre, motion/transition set and colour scheme; see reel-templates/README.md and the style field of posted items."
   },
-  "queue": [],
+  "queue": [
+    {
+      "id": "ts0010-teen-numbers-penguin-count-along",
+      "status": "queued",
+      "product": "TS-0010 Winter Teen Numbers Math Centers 11-20 (TpT 18729359, $5.00)",
+      "file": "reels/ts0010-teen-numbers-penguin-count-along.mp4",
+      "thumb_offset_ms": 1600,
+      "style": {
+        "concept": "story mini-scene + count-along (Pip the penguin skates onto a night rink and kicks snowballs into two ten frames: each landing is the next vibraphone note, the full frame flashes TEN!, the extras count on and three puzzle pieces snap into 14 = 10 + 4; round 2 faster (a whole ten skids in, + 7 = 17); your turn 10 + 6 with Pip skating a 4-beat timer track, the ice cracks on TIME!, 'comment the number' + tag a teacher friend)",
+        "genre": "ice-rink swing jazz 112 BPM (walking upright bass, swung ride, finger snaps on 2 & 4, Rhodes comping, rising vibraphone count melody; rink SFX: skate scrape, snowball plop, glockenspiel TEN! chord, wooden puzzle snap, skate ticks, ice crack + sub boom, rubber stamp thump)",
+        "motion": "character skates in and skids to a stop with ice spray, arcing kicked snowballs with squash landings, whole ten frame skids in with speed lines, puzzle pieces slide in from both sides and snap with shake + glow, skating sway camera with hit punches, Pip skate-wipe dragging the new colour, diamond reveal, camera tilt-up, zoom through a ten-frame cell, venetian blinds, pills skating in from alternating sides, stamp slam, falling snowflakes on the end card",
+        "colors": "navy night rink hook, blue round 1, purple round 2, coral your turn, green product, sunshine yellow end"
+      },
+      "caption": "🐧 Is 14 ten and 4 more? Count along with Pip! Teen numbers ten frame math centers for kindergarten and 1st grade.\n\nPause on your turn and count the snowballs: what is 10 + 6? Comment your answer 👇 and tag a teacher friend who is teaching teen numbers this winter!\n\n❄️ 4 winter math centers for 11-20: Snowball Puzzles, Count the Room, Penguin Before & After and a Snowball Cover-Up partner game\n✏️ 44 pages in color + black & white, with recording sheets and an answer key\n\nFind it on @teacherspayteachers. Tap the link in bio to see it in the Teachora Studio store!",
+      "hashtags": [
+        "#kinderteacher",
+        "#iteachfirst",
+        "#kindergartenmath",
+        "#tenframes",
+        "#teacherspayteachers"
+      ]
+    }
+  ],
   "posted": [
     {
       "id": "ts0002-ten-frames-reel",
