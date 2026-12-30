@@ -9,29 +9,7 @@
     "min_hours_between_posts": 10,
     "variety": "Every Reel must differ from the last 3 in concept, music genre, motion/transition set and colour scheme; see reel-templates/README.md and the style field of posted items."
   },
-  "queue": [
-    {
-      "id": "ts0011-100th-day-parade-count-by-tens",
-      "status": "queued",
-      "product": "TS-0011 100th Day of School Activities K-1 (TpT 18729412, $4.50)",
-      "file": "reels/ts0011-100th-day-parade-count-by-tens.mp4",
-      "thumb_offset_ms": 1600,
-      "style": {
-        "concept": "marching-band count-up + your turn (blocks 1-0-0 drop on the drum: 'Can your class count to 100 BY TENS?'; ten 'marching tens' rods with legs and band hats march in one per beat, each arrival a rising bell-lyre note, the counter flips 10..100, confetti cannons + crown drop at 100; your turn: seven rods march in, a bass drum counts 3-2-1, the drum major's whistle stops them on '?', 'comment your answer' + tag a teacher friend)",
-        "genre": "100th-day marching band 126 BPM in Bb (bass drum on every step, snare cadence with rim clicks, sousaphone oom-pah, brass afterbeats, trumpet fanfare, bell lyre count melody; parade SFX: wood-block thunks, drum-major whistle, party-popper confetti cannons + crowd cheer and claps, crown ding, timpani/bass-drum countdown, stop whistle, stamp)",
-        "motion": "number blocks fall and squash with impact lines, characters march with alternating legs and plume sway, marching-step camera bob with hit punch-ins, rods march in from the right (round 1) and left (your turn), confetti cannons with gravity + spin, crown bounce-drop, bass drum with swinging mallet, STOP sticker pop; transitions: diagonal parade-ribbon sweep, barn-door curtains, diagonal checkerboard flip, clock wipe; falling confetti on product and end",
-        "colors": "blue striped hook, cream dot-grid round 1, green striped your turn, purple product (matches cover), coral end"
-      },
-      "caption": "💯 Can your class count to 100 by tens? 100th day of school activities for kindergarten and 1st grade math and literacy.\n\nPause on your turn and count the marching tens: how many cubes? Comment your answer 👇 and tag a teacher friend who is planning the 100th day!\n\n📚 18 printables for K-1: Count by 10s to 100, hundred charts, Count the Tens, Roll and Color to 100, \"If I Had 100…\" writing and more\n👑 29 pages, with a \"100 Days Brighter\" crown + certificate and an answer key\n\nFind it on @teacherspayteachers, then tap the link in bio to see it in the Teachora Studio store!",
-      "hashtags": [
-        "#kindergartenteacher",
-        "#firstgradeteacher",
-        "#100thdayofschool",
-        "#mathcenters",
-        "#teacherspayteachers"
-      ]
-    }
-  ],
+  "queue": [],
   "posted": [
     {
       "id": "ts0002-ten-frames-reel",
@@ -209,6 +187,31 @@
         "#iteachfirst",
         "#kindergartenmath",
         "#tenframes",
+        "#teacherspayteachers"
+      ]
+    },
+    {
+      "id": "ts0011-100th-day-parade-count-by-tens",
+      "date": "2026-12-29",
+      "permalink": null,
+      "permalink_note": "not in Windsor cache at post time; see https://www.instagram.com/teachora_studio/",
+      "media_id": "18066465815802686",
+      "via": "windsor",
+      "product": "TS-0011 100th Day of School Activities K-1 (TpT 18729412, $4.50)",
+      "file": "reels/ts0011-100th-day-parade-count-by-tens.mp4",
+      "thumb_offset_ms": 1600,
+      "style": {
+        "concept": "marching-band count-up + your turn (blocks 1-0-0 drop on the drum: 'Can your class count to 100 BY TENS?'; ten 'marching tens' rods with legs and band hats march in one per beat, each arrival a rising bell-lyre note, the counter flips 10..100, confetti cannons + crown drop at 100; your turn: seven rods march in, a bass drum counts 3-2-1, the drum major's whistle stops them on '?', 'comment your answer' + tag a teacher friend)",
+        "genre": "100th-day marching band 126 BPM in Bb (bass drum on every step, snare cadence with rim clicks, sousaphone oom-pah, brass afterbeats, trumpet fanfare, bell lyre count melody; parade SFX: wood-block thunks, drum-major whistle, party-popper confetti cannons + crowd cheer and claps, crown ding, timpani/bass-drum countdown, stop whistle, stamp)",
+        "motion": "number blocks fall and squash with impact lines, characters march with alternating legs and plume sway, marching-step camera bob with hit punch-ins, rods march in from the right (round 1) and left (your turn), confetti cannons with gravity + spin, crown bounce-drop, bass drum with swinging mallet, STOP sticker pop; transitions: diagonal parade-ribbon sweep, barn-door curtains, diagonal checkerboard flip, clock wipe; falling confetti on product and end",
+        "colors": "blue striped hook, cream dot-grid round 1, green striped your turn, purple product (matches cover), coral end"
+      },
+      "caption": "💯 Can your class count to 100 by tens? 100th day of school activities for kindergarten and 1st grade math and literacy.\n\nPause on your turn and count the marching tens: how many cubes? Comment your answer 👇 and tag a teacher friend who is planning the 100th day!\n\n📚 18 printables for K-1: Count by 10s to 100, hundred charts, Count the Tens, Roll and Color to 100, \"If I Had 100…\" writing and more\n👑 29 pages, with a \"100 Days Brighter\" crown + certificate and an answer key\n\nFind it on @teacherspayteachers, then tap the link in bio to see it in the Teachora Studio store!",
+      "hashtags": [
+        "#kindergartenteacher",
+        "#firstgradeteacher",
+        "#100thdayofschool",
+        "#mathcenters",
         "#teacherspayteachers"
       ]
     }
