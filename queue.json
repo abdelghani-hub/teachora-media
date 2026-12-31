@@ -9,7 +9,29 @@
     "min_hours_between_posts": 10,
     "variety": "Every Reel must differ from the last 3 in concept, music genre, motion/transition set and colour scheme; see reel-templates/README.md and the style field of posted items."
   },
-  "queue": [],
+  "queue": [
+    {
+      "id": "ts0012-sentence-scramble-cocoa-race",
+      "status": "queued",
+      "product": "TS-0012 Winter Sentence Scramble K-1 (TpT 18729453, $4.50)",
+      "file": "reels/ts0012-sentence-scramble-cocoa-race.mp4",
+      "thumb_offset_ms": 2000,
+      "style": {
+        "concept": "cozy cocoa unscramble / can you beat the kids? (four real scrambled tiles from card A4 tumble onto a strip by a steaming mug: 'Can your kids FIX this sentence?'; round 1 Level A: tiles arc from the messy row into dashed slots one per beat, capital-letter and period rings, check badge; round 2 Level B at 2x speed, tiles hop on 8ths; your turn 'A fox runs in the snow.' drops in scrambled, a cocoa-mug timer melts 3 marshmallows 3-2-1, a spoon clinks TIME!, 'comment the sentence' + 'save this for Monday')",
+        "genre": "cozy bossa nova 104 BPM (nylon-string guitar comping, rim-click bossa clave, brushed shaker, soft surdo kick, root-fifth bass, warm e-piano, vibraphone note per landed tile; kitchen-table SFX: wooden tile drops, magnetic clicks, swishes, check chimes, marshmallow plops, spoon-on-mug clink, steam hiss, stamp)",
+        "motion": "tiles tumble-drop with spin and squash, arc hops with lift/scale into slots, 16th-note drop-ins, coral ring pops, check badge slam, melting marshmallows with ripples, swinging spoon, bossa-sway camera with slow dolly-in and hit punches; transitions: steam fog puffs, cocoa pour + drain with wavy surface, alternating row slide, polka-dot reveal, icing drip curtain",
+        "colors": "teal frosty window hook, yellow gingham round 1, blue knit round 2, navy night your turn, green product (matches cover), purple end"
+      },
+      "caption": "☕ Can your kids fix this scrambled sentence? Winter sentence building cards + cut and paste for kindergarten and 1st grade literacy centers.\n\nPause on YOUR TURN and unscramble it before the spoon hits the mug. Comment the fixed sentence 👇 and save this for your Monday literacy block!\n\n📚 20 winter sentences with picture clues: Level A (4 words) and Level B (5-6 words)\n✂️ Task cards + cut and paste pages, 33 pages with an answer key\n\nFind it on @teacherspayteachers. Tap the link in bio to see it in the Teachora Studio store!",
+      "hashtags": [
+        "#iteachk",
+        "#iteachfirst",
+        "#literacycenters",
+        "#sentencebuilding",
+        "#teacherspayteachers"
+      ]
+    }
+  ],
   "posted": [
     {
       "id": "ts0002-ten-frames-reel",
@@ -193,8 +215,7 @@
     {
       "id": "ts0011-100th-day-parade-count-by-tens",
       "date": "2026-12-29",
-      "permalink": null,
-      "permalink_note": "not in Windsor cache at post time; see https://www.instagram.com/teachora_studio/",
+      "permalink": "https://www.instagram.com/reel/DhjUmZzhz7k/",
       "media_id": "18066465815802686",
       "via": "windsor",
       "product": "TS-0011 100th Day of School Activities K-1 (TpT 18729412, $4.50)",
