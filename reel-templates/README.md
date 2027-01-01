@@ -12,6 +12,7 @@ index.html, assets/cover.png = listing image 1). `Baloo2.ttf` = brand font.
 
 - `ts0012-sentence-scramble-cocoa-race`: concept "cozy cocoa unscramble" (bossa nova, 104 BPM, word tiles arc into dashed slots, capital/period rings, cocoa-mug marshmallow timer + spoon clink; transitions fog, cocoa pour, row slide, polka dots, icing drip). Note: verify needs a visible hit (flash/punch) on every 'av' marker; a squash alone was not detected.
 - `ts0010-teen-numbers-penguin-count-along`: concept "story mini-scene + count-along" (ice-rink swing jazz, 112 BPM, Pip the penguin kicks snowballs into ten frames, vibes note per landing, puzzle snap, skating timer track + ice crack; transitions skate-wipe, diamond, tilt-up, cell zoom, blinds). Note: there is no `I.metal` export, use `I.hat(true)` + a high `I.bell` for a ride.
+- `ts0013-valentine-mailbox-mystery`: concept "valentine mailbox mystery" (sweetheart synth-pop, 124 BPM, mailbox slam + flag, envelopes open to real cards, count-on hop arcs, clothespin from below, candy-heart timer + wax seal; transitions heart iris, mail-slot squash, heart confetti, stamp tear, card flip). Note: a flip/squash transition that changes the picture before a sync beat makes verify see the cut early: close onto a solid colour before the beat and open the new scene ON the beat.
 ## THE VARIETY RULE (seller's request 2026-12-10)
 Same brand, never the same Reel. Keep only the identity: Cubes & Soleil colours
 (navy #1B2F43, cream #FFF6E7, yellow #FFC93C, coral #EF5B5B, teal #1A9A8C, blue #306DB6,

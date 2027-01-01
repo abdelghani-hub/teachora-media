@@ -9,7 +9,29 @@
     "min_hours_between_posts": 10,
     "variety": "Every Reel must differ from the last 3 in concept, music genre, motion/transition set and colour scheme; see reel-templates/README.md and the style field of posted items."
   },
-  "queue": [],
+  "queue": [
+    {
+      "id": "ts0013-valentine-mailbox-mystery",
+      "status": "queued",
+      "product": "TS-0013 VALENTINE'S DAY Math Centers Kindergarten (TpT 18744564, $6.00)",
+      "file": "reels/ts0013-valentine-mailbox-mystery.mp4",
+      "thumb_offset_ms": 2000,
+      "style": {
+        "concept": "valentine mailbox mystery (a coral classroom mailbox slams down, the flag springs up with 'Can your kinders solve these LOVE LETTERS?', three envelopes #1 #4 #5 shoot out and fan; round 1: envelope #1 flips open, the real Love Letter Addition card 2+1 slides out, letters light up 1-2-3, a clothespin bites 3; round 2 'COUNT ON!': card 2+2, a big 2 on the first group hops to 3, 4, clip bites 4; your turn card 5+3 with three candy hearts popping 3-2-1 over a heartbeat, a wax seal stamps TIME!, 'comment your answer: 7, 8 or 9?' + 'tag a teacher friend')",
+        "genre": "sweetheart synth-pop 124 BPM in Bb (soft four-on-the-floor, layered claps on 2 & 4, 16th closed hats + off-beat open hats, octave-bouncing synth bass, 16th pluck arpeggios, supersaw chord stabs on the hits, music-box count melody; mailbox SFX: metal slam, flag boing, paper fwips, card slides, candy-heart pops, heartbeat timer, clothespin snap, wax-seal stamp)",
+        "motion": "mailbox slam with squash + impact lines, spring flag, envelopes shoot out on arcs with spin and fan, envelope flap flips open and the card rises out while the envelope drops away, letters glow + number badges pop, dashed count-on hop arcs, clothespin rises from below and bites, heart check badge slam, card slides in with a tilt, candy hearts pulse on the beat and burst into mini hearts, wax seal slam; camera heartbeat pulse on every beat + hit punch-ins + settling tilt; transitions: heart iris, mail-slot squash, heart-confetti burst, perforated stamp tear, card flip onto the beat",
+        "colors": "sunshine yellow with coral hearts hook, teal heart-stripes round 1, blue dots round 2, purple heartbeat-rings your turn, coral product (matches cover), cream hearts end"
+      },
+      "caption": "💌 Can your kinders solve these love letters? Valentine's Day addition task cards for kindergarten math centers.\n\nPause on YOUR TURN and solve 5 + 3 before the candy hearts pop. Comment your answer 👇 and tag a kinder teacher friend who needs February centers!\n\n💗 8 Valentine math centers with 12 task cards each (96 cards): counting, addition and subtraction within 10, comparing, missing numbers, making 10, shapes and patterns\n🖨️ Color + B&W cards, recording sheets and answer keys, 66 pages\n\nFind it on @teacherspayteachers. Tap the link in bio to grab it from the Teachora Studio store!",
+      "hashtags": [
+        "#kindergartenteacher",
+        "#kinderteacher",
+        "#kindergartenmath",
+        "#valentinesdayactivities",
+        "#teacherspayteachers"
+      ]
+    }
+  ],
   "posted": [
     {
       "id": "ts0002-ten-frames-reel",
